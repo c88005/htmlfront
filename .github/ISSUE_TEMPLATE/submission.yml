@@ -51,8 +51,9 @@ body:
         - Beta
         - Prerelease
         - Release
+      default: 4
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: description
