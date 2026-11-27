@@ -1,0 +1,76 @@
+name: Submission
+description: Submit your project
+title: "[SUBMISSION]: "
+labels: ["submission"] # Avoid putting owner-only labels like 'verified' here!
+body:
+  - type: markdown
+    attributes:
+      value: |
+        After submission you will have to wait some time, pls be patient
+
+  - type: input
+    id: link
+    attributes:
+      label: Github link or any other direct link for a zip file
+      description: Cant be passworded or app will give an error
+    validations:
+      required: true
+
+   - type: input
+    id: icon
+    attributes:
+      label: Direct link for an Icon
+      description: Has to be a direct link like website.com/image.png
+    validations:
+      required: true
+    
+   - type: input
+    id: name
+    attributes:
+      label: Name of the project
+      description: Display name
+    validations:
+      required: true
+      
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Version of the project
+      placeholder: 1.0.0
+    validations:
+      required: false
+
+  - type: dropdown
+    id: state
+    attributes:
+      label: Project state
+      options:
+        - WIP
+        - Alpha
+        - Beta
+        - Prerelease
+        - Release
+      placeholder: Release
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Some explanation for the game or anything else really
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Kinda necessary stuff (still all of them will get checked on verification)
+      options:
+        - label: Project contains copyrighted stuff like music (not blockable just a small warning for others)
+          required: false
+        - label: Project is not vibecoded slop
+          required: true
+        - label: Project is not made on engines like Unity/Godot 
+          required: true
