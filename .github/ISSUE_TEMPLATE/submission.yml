@@ -1,7 +1,7 @@
 name: Submission
 description: Submit your project
 title: "[SUBMISSION]: "
-labels: ["submission"] # Avoid putting owner-only labels like 'verified' here!
+labels: ["submission"]
 body:
   - type: markdown
     attributes:
@@ -16,22 +16,22 @@ body:
     validations:
       required: true
 
-   - type: input
+  - type: input
     id: icon
     attributes:
       label: Direct link for an Icon
       description: Has to be a direct link like website.com/image.png
     validations:
       required: true
-    
-   - type: input
+
+  - type: input
     id: name
     attributes:
       label: Name of the project
       description: Display name
     validations:
       required: true
-      
+
   - type: input
     id: version
     attributes:
@@ -51,7 +51,6 @@ body:
         - Beta
         - Prerelease
         - Release
-      placeholder: Release
     validations:
       required: false
 
@@ -72,5 +71,5 @@ body:
           required: false
         - label: Project is not vibecoded slop
           required: true
-        - label: Project is not made on engines like Unity/Godot 
+        - label: Project is not made on engines like Unity/Godot
           required: true
